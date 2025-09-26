@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Standard favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+
+    <!-- High-resolution favicon for Retina & Mobile -->
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+    <link rel="manifest" href="site.webmanifest">
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <title>Student String Formatter</title>
+
+    
+    <style>
+      body {
+        font-family: "Segoe UI", Tahoma, sans-serif;
+        background: #eef6ff;
+        padding: 30px;
+      }
+      h1 {
+        color: #1e40af;
+      }
+      label {
+        font-weight: bold;
+      }
+      input, button {
+        margin: 8px 0;
+        padding: 8px 10px;
+        border: 1px solid #aaa;
+        border-radius: 4px;
+      }
+      button {
+        background-color: #1e3a8a;
+        color: white;
+        cursor: pointer;
+      }
+      #profile-box {
+        margin-top: 20px;
+        background: #ffffff;
+        border-left: 5px solid #1d4ed8;
+        padding: 15px;
+        border-radius: 5px;
+        font-family: monospace;
+        white-space: pre-wrap;
+      }
+    </style>
+</head>
+<body>
+
+    <h1>🖊️Student String Formatter</h1>
+
+    <label for="fullname">Name:</label>
+    <input id="fullname" type="text" placeholder="Enter your fullname" />
+
+    <label for="age">Age:</label>
+    <input id="age" type="number" placeholder="Enter your age" />
+
+    <label for="school">School:</label>
+    <input id="school" type="text" placeholder="Enter your school" />
+
+    <button id="make-message">Show My Profile</button>
+
+    <div id="profile-box"></div>
+
+    <py-config>
+      [[fetch]]
+      files = ["main.py"]
+    </py-config>
+
+    <script type="py" src="./main.py"></script>
+
+  </body>
+</html>
